@@ -1,29 +1,29 @@
-# kenso 0.1.278, written by the Kenso CLI release. Each release replaces this file: do not edit it by hand.
+# kenso 0.1.280, written by the Kenso CLI release. Each release replaces this file: do not edit it by hand.
 class Kenso < Formula
   desc "Bulk lead, CRM and Studio work for people and coding agents"
   homepage "https://ken.so/cli"
-  version "0.1.278"
+  version "0.1.280"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://downloads.ken.so/desktop/cli/0.1.278/kenso-0.1.278-darwin-arm64.tar.gz"
-      sha256 "4ccdc520b30c9d52f8c7239597df020e775d5a2b9905fa2f03c192e4d9b9a6dc"
+      url "https://downloads.ken.so/desktop/cli/0.1.280/kenso-0.1.280-darwin-arm64.tar.gz"
+      sha256 "9fa6bf49754f65d996f0cfac81538184bc7f01b3a57ccc81933cd637b25e61d8"
     end
     on_intel do
-      url "https://downloads.ken.so/desktop/cli/0.1.278/kenso-0.1.278-darwin-x64.tar.gz"
-      sha256 "c7454805a45bc7aafb98f8ad438003c412b90421a90c5944ec700790423319f6"
+      url "https://downloads.ken.so/desktop/cli/0.1.280/kenso-0.1.280-darwin-x64.tar.gz"
+      sha256 "58db01266ca4dd711fafde2a82c7efe4124d6942adfc86f100b97c75d103946d"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://downloads.ken.so/desktop/cli/0.1.278/kenso-0.1.278-linux-arm64.tar.gz"
-      sha256 "cc1a2256fbf2a1c4eddd4c0dfd79d9fcbe5cc70815ac3ea212f8d644fa78c531"
+      url "https://downloads.ken.so/desktop/cli/0.1.280/kenso-0.1.280-linux-arm64.tar.gz"
+      sha256 "43586ec066eb66d67cbd6c30198c2f051286432cb5d16fe93712c25cfad2935c"
     end
     on_intel do
-      url "https://downloads.ken.so/desktop/cli/0.1.278/kenso-0.1.278-linux-x64.tar.gz"
-      sha256 "e8a8742bf716a8209241e68da920abbecf4e1bffd9db48ab0da907d4757eb0a3"
+      url "https://downloads.ken.so/desktop/cli/0.1.280/kenso-0.1.280-linux-x64.tar.gz"
+      sha256 "63c9496b10a79f5ac010dfb88a6766a050bc9332f6d841193ad588ee107c81a5"
     end
   end
 
